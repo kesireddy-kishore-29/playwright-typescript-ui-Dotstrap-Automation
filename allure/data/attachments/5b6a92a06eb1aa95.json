@@ -1,0 +1,14 @@
+{
+  "path": "/items",
+  "timing": {
+    "ttfb": 7,
+    "domContentLoaded": 28,
+    "load": 29
+  },
+  "budget": {
+    "path": "/items",
+    "ttfb": 300,
+    "domContentLoaded": 1500,
+    "load": 2500
+  }
+}

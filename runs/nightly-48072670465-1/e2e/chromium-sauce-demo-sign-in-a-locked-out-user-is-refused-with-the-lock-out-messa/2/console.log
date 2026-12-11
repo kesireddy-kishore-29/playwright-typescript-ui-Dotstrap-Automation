@@ -1,0 +1,3 @@
+[error] Access to fetch at 'https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=**** from origin 'https://www.saucedemo.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. (https://www.saucedemo.com/)
+[requestfailed] POST https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=**** — net::ERR_FAILED
+[error] Failed to load resource: net::ERR_FAILED (https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=****

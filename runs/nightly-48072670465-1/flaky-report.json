@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "repo": "playwright-typescript-ui-Dotstrap-Automation",
+  "runId": "nightly-48072670465-1",
+  "generatedAt": "2026-12-08T13:43:13.344Z",
+  "flaky": [
+    {
+      "testId": "chromium › e2e/login.spec.ts › Sauce Demo sign-in › a locked-out user is refused with the lock-out message",
+      "title": "Sauce Demo sign-in › a locked-out user is refused with the lock-out message",
+      "featureIds": [
+        "FEAT-LOGIN-03"
+      ],
+      "attempts": 3,
+      "firstError": "Error: console errors during the test (allow expected ones with allowedConsoleErrors)"
+    }
+  ]
+}
