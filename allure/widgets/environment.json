@@ -1,0 +1,1 @@
+[{"values":["nightly-50465761576-1"],"name":"runId"},{"values":["all"],"name":"recordMode"},{"values":["http://localhost:4173"],"name":"appBaseUrl"},{"values":["https://www.saucedemo.com"],"name":"sauceBaseUrl"},{"values":["v24.24.0"],"name":"node"},{"values":["linux x64"],"name":"os"}]
