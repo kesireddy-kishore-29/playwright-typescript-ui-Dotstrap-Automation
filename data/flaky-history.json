@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "occurrences": [
+    {
+      "date": "2026-12-08",
+      "runId": "nightly-48072670465-1",
+      "testId": "chromium › e2e/login.spec.ts › Sauce Demo sign-in › a locked-out user is refused with the lock-out message",
+      "title": "Sauce Demo sign-in › a locked-out user is refused with the lock-out message"
+    },
+    {
+      "date": "2026-12-09",
+      "runId": "nightly-48336724061-1",
+      "testId": "chromium › e2e/inventory.spec.ts › Sauce Demo inventory › opens a product detail page and comes back",
+      "title": "Sauce Demo inventory › opens a product detail page and comes back"
+    },
+    {
+      "date": "2026-12-23",
+      "runId": "nightly-51293392291-1",
+      "testId": "chromium › e2e/inventory.spec.ts › Sauce Demo inventory › opens a product detail page and comes back",
+      "title": "Sauce Demo inventory › opens a product detail page and comes back"
+    },
+    {
+      "date": "2026-12-27",
+      "runId": "nightly-52087827810-1",
+      "testId": "chromium › e2e/inventory.spec.ts › Sauce Demo inventory › opens a product detail page and comes back",
+      "title": "Sauce Demo inventory › opens a product detail page and comes back"
+    },
+    {
+      "date": "2026-12-31",
+      "runId": "nightly-52942841191-1",
+      "testId": "chromium › e2e/inventory.spec.ts › Sauce Demo inventory › opens a product detail page and comes back",
+      "title": "Sauce Demo inventory › opens a product detail page and comes back"
+    }
+  ]
+}
